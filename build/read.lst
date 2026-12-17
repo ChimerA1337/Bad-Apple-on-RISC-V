@@ -1,0 +1,234 @@
+GAS LISTING /tmp/ccB1Qf7o.s 			page 1
+
+
+   1              		.file	"read.c"
+   2              		.option nopic
+   3              		.attribute arch, "rv32i2p0_m2p0_a2p0_c2p0"
+   4              		.attribute unaligned_access, 0
+   5              		.attribute stack_align, 16
+   6              		.text
+   7              	.Ltext0:
+   8              		.cfi_sections	.debug_frame
+   9              		.section	.text._read,"ax",@progbits
+  10              		.align	1
+  11              		.globl	_read
+  13              	_read:
+  14              	.LFB1:
+  15              		.file 1 "../../firmware/RISCV/stubs/read.c"
+   1:../../firmware/RISCV/stubs/read.c **** /* See LICENSE of license details. */
+   2:../../firmware/RISCV/stubs/read.c **** 
+   3:../../firmware/RISCV/stubs/read.c **** #include <stdint.h>
+   4:../../firmware/RISCV/stubs/read.c **** #include <errno.h>
+   5:../../firmware/RISCV/stubs/read.c **** #include <unistd.h>
+   6:../../firmware/RISCV/stubs/read.c **** #include <sys/types.h>
+   7:../../firmware/RISCV/stubs/read.c **** 
+   8:../../firmware/RISCV/stubs/read.c **** #include "stub.h"
+   9:../../firmware/RISCV/stubs/read.c **** 
+  10:../../firmware/RISCV/stubs/read.c **** ssize_t _read(int fd, void* ptr, size_t len)
+  11:../../firmware/RISCV/stubs/read.c **** {
+  16              		.loc 1 11 1
+  17              		.cfi_startproc
+  18              	.LVL0:
+  12:../../firmware/RISCV/stubs/read.c ****   return _stub(EBADF);
+  19              		.loc 1 12 3
+  20              		.file 2 "../../firmware/RISCV/stubs/stub.h"
+   1:../../firmware/RISCV/stubs/stub.h **** /* See LICENSE of license details. */
+   2:../../firmware/RISCV/stubs/stub.h **** #ifndef _NUCLEI_SYS_STUB_H
+   3:../../firmware/RISCV/stubs/stub.h **** #define _NUCLEI_SYS_STUB_H
+   4:../../firmware/RISCV/stubs/stub.h **** 
+   5:../../firmware/RISCV/stubs/stub.h **** #include <stdint.h>
+   6:../../firmware/RISCV/stubs/stub.h **** #if   defined (__GNUC__)
+   7:../../firmware/RISCV/stubs/stub.h **** #include <unistd.h>
+   8:../../firmware/RISCV/stubs/stub.h **** #endif
+   9:../../firmware/RISCV/stubs/stub.h **** 
+  10:../../firmware/RISCV/stubs/stub.h **** void write_hex(int fd, unsigned long int hex);
+  11:../../firmware/RISCV/stubs/stub.h **** 
+  12:../../firmware/RISCV/stubs/stub.h **** static inline int _stub(int err)
+  13:../../firmware/RISCV/stubs/stub.h **** {
+  14:../../firmware/RISCV/stubs/stub.h ****   return -1;
+  21              		.loc 2 14 3
+  13:../../firmware/RISCV/stubs/read.c **** }
+  22              		.loc 1 13 1 is_stmt 0
+  23 0000 7D55     		li	a0,-1
+  24              	.LVL1:
+  25 0002 8280     		ret
+  26              		.cfi_endproc
+  27              	.LFE1:
+  29              		.text
+  30              	.Letext0:
+  31              		.file 3 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/lib/gcc/riscv64-
+  32              		.file 4 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+GAS LISTING /tmp/ccB1Qf7o.s 			page 2
+
+
+  33              		.file 5 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+  34              		.file 6 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+  35              		.file 7 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+  36              		.file 8 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+  37              		.file 9 "/home/chimera/Desktop/InbyggdaSystem/toolchain-gd32v-v202-linux/compiler/riscv64-unknown-
+GAS LISTING /tmp/ccB1Qf7o.s 			page 3
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 read.c
+     /tmp/ccB1Qf7o.s:13     .text._read:0000000000000000 _read
+     /tmp/ccB1Qf7o.s:17     .text._read:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:19     .text._read:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:21     .text._read:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:22     .text._read:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:23     .text._read:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:26     .text._read:0000000000000004 .L0 
+     /tmp/ccB1Qf7o.s:29     .text._read:0000000000000004 .L0 
+                     .debug_frame:0000000000000000 .L0 
+     /tmp/ccB1Qf7o.s:1569   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/ccB1Qf7o.s:2338   .debug_str:000000000000047a .LASF130
+     /tmp/ccB1Qf7o.s:2116   .debug_str:000000000000000c .LASF131
+     /tmp/ccB1Qf7o.s:2254   .debug_str:00000000000002ba .LASF132
+     /tmp/ccB1Qf7o.s:2106   .debug_ranges:0000000000000000 .Ldebug_ranges0
+     /tmp/ccB1Qf7o.s:2112   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/ccB1Qf7o.s:2150   .debug_str:00000000000000e1 .LASF0
+     /tmp/ccB1Qf7o.s:2270   .debug_str:000000000000034f .LASF1
+     /tmp/ccB1Qf7o.s:2276   .debug_str:000000000000036b .LASF2
+     /tmp/ccB1Qf7o.s:2220   .debug_str:000000000000021d .LASF3
+     /tmp/ccB1Qf7o.s:2166   .debug_str:0000000000000126 .LASF4
+     /tmp/ccB1Qf7o.s:2214   .debug_str:00000000000001fe .LASF5
+     /tmp/ccB1Qf7o.s:2148   .debug_str:00000000000000d3 .LASF6
+     /tmp/ccB1Qf7o.s:2134   .debug_str:000000000000007c .LASF7
+     /tmp/ccB1Qf7o.s:2206   .debug_str:00000000000001da .LASF8
+     /tmp/ccB1Qf7o.s:2120   .debug_str:0000000000000034 .LASF10
+     /tmp/ccB1Qf7o.s:2250   .debug_str:00000000000002a7 .LASF9
+     /tmp/ccB1Qf7o.s:2234   .debug_str:0000000000000268 .LASF11
+     /tmp/ccB1Qf7o.s:2264   .debug_str:000000000000032c .LASF12
+     /tmp/ccB1Qf7o.s:2322   .debug_str:000000000000043d .LASF13
+     /tmp/ccB1Qf7o.s:2358   .debug_str:000000000000055a .LASF14
+     /tmp/ccB1Qf7o.s:2230   .debug_str:000000000000025a .LASF15
+     /tmp/ccB1Qf7o.s:2208   .debug_str:00000000000001e7 .LASF16
+     /tmp/ccB1Qf7o.s:2314   .debug_str:000000000000041b .LASF17
+     /tmp/ccB1Qf7o.s:2316   .debug_str:0000000000000423 .LASF18
+     /tmp/ccB1Qf7o.s:2286   .debug_str:0000000000000393 .LASF19
+     /tmp/ccB1Qf7o.s:2344   .debug_str:0000000000000510 .LASF20
+     /tmp/ccB1Qf7o.s:2268   .debug_str:000000000000033d .LASF21
+     /tmp/ccB1Qf7o.s:2192   .debug_str:000000000000019d .LASF22
+     /tmp/ccB1Qf7o.s:2196   .debug_str:00000000000001ae .LASF27
+     /tmp/ccB1Qf7o.s:2334   .debug_str:0000000000000467 .LASF23
+     /tmp/ccB1Qf7o.s:2308   .debug_str:0000000000000406 .LASF24
+     /tmp/ccB1Qf7o.s:2190   .debug_str:0000000000000197 .LASF25
+     /tmp/ccB1Qf7o.s:2352   .debug_str:0000000000000545 .LASF26
+     /tmp/ccB1Qf7o.s:2204   .debug_str:00000000000001d5 .LASF28
+     /tmp/ccB1Qf7o.s:2146   .debug_str:00000000000000ca .LASF29
+     /tmp/ccB1Qf7o.s:2328   .debug_str:0000000000000451 .LASF30
+     /tmp/ccB1Qf7o.s:2156   .debug_str:00000000000000f9 .LASF31
+     /tmp/ccB1Qf7o.s:2382   .debug_str:00000000000005c5 .LASF32
+     /tmp/ccB1Qf7o.s:2258   .debug_str:0000000000000310 .LASF33
+     /tmp/ccB1Qf7o.s:2244   .debug_str:000000000000028d .LASF34
+     /tmp/ccB1Qf7o.s:2354   .debug_str:000000000000054a .LASF35
+     /tmp/ccB1Qf7o.s:2278   .debug_str:0000000000000375 .LASF36
+     /tmp/ccB1Qf7o.s:2368   .debug_str:0000000000000585 .LASF37
+     /tmp/ccB1Qf7o.s:2160   .debug_str:0000000000000108 .LASF38
+     /tmp/ccB1Qf7o.s:2186   .debug_str:000000000000018a .LASF39
+GAS LISTING /tmp/ccB1Qf7o.s 			page 4
+
+
+     /tmp/ccB1Qf7o.s:2114   .debug_str:0000000000000000 .LASF40
+     /tmp/ccB1Qf7o.s:2340   .debug_str:0000000000000502 .LASF41
+     /tmp/ccB1Qf7o.s:2170   .debug_str:0000000000000136 .LASF42
+     /tmp/ccB1Qf7o.s:2260   .debug_str:0000000000000319 .LASF43
+     /tmp/ccB1Qf7o.s:2300   .debug_str:00000000000003d6 .LASF44
+     /tmp/ccB1Qf7o.s:2188   .debug_str:0000000000000192 .LASF45
+     /tmp/ccB1Qf7o.s:2280   .debug_str:000000000000037f .LASF46
+     /tmp/ccB1Qf7o.s:2154   .debug_str:00000000000000f3 .LASF47
+     /tmp/ccB1Qf7o.s:2118   .debug_str:000000000000002e .LASF48
+     /tmp/ccB1Qf7o.s:2288   .debug_str:000000000000039e .LASF49
+     /tmp/ccB1Qf7o.s:2168   .debug_str:000000000000012f .LASF50
+     /tmp/ccB1Qf7o.s:2216   .debug_str:0000000000000210 .LASF51
+     /tmp/ccB1Qf7o.s:2136   .debug_str:0000000000000093 .LASF52
+     /tmp/ccB1Qf7o.s:2162   .debug_str:0000000000000116 .LASF53
+     /tmp/ccB1Qf7o.s:2200   .debug_str:00000000000001c5 .LASF54
+     /tmp/ccB1Qf7o.s:2242   .debug_str:0000000000000286 .LASF55
+     /tmp/ccB1Qf7o.s:2318   .debug_str:000000000000042b .LASF56
+     /tmp/ccB1Qf7o.s:2372   .debug_str:000000000000059f .LASF57
+     /tmp/ccB1Qf7o.s:2152   .debug_str:00000000000000ed .LASF58
+     /tmp/ccB1Qf7o.s:2364   .debug_str:0000000000000577 .LASF59
+     /tmp/ccB1Qf7o.s:2174   .debug_str:0000000000000145 .LASF60
+     /tmp/ccB1Qf7o.s:2180   .debug_str:0000000000000163 .LASF61
+     /tmp/ccB1Qf7o.s:2128   .debug_str:0000000000000056 .LASF62
+     /tmp/ccB1Qf7o.s:2236   .debug_str:000000000000026f .LASF63
+     /tmp/ccB1Qf7o.s:2292   .debug_str:00000000000003b0 .LASF64
+     /tmp/ccB1Qf7o.s:2238   .debug_str:0000000000000275 .LASF65
+     /tmp/ccB1Qf7o.s:2310   .debug_str:000000000000040e .LASF66
+     /tmp/ccB1Qf7o.s:2324   .debug_str:0000000000000445 .LASF67
+     /tmp/ccB1Qf7o.s:2172   .debug_str:000000000000013e .LASF68
+     /tmp/ccB1Qf7o.s:2210   .debug_str:00000000000001ee .LASF69
+     /tmp/ccB1Qf7o.s:2194   .debug_str:00000000000001a6 .LASF70
+     /tmp/ccB1Qf7o.s:2298   .debug_str:00000000000003d1 .LASF71
+     /tmp/ccB1Qf7o.s:2124   .debug_str:0000000000000043 .LASF72
+     /tmp/ccB1Qf7o.s:2306   .debug_str:00000000000003ed .LASF73
+     /tmp/ccB1Qf7o.s:2302   .debug_str:00000000000003db .LASF74
+     /tmp/ccB1Qf7o.s:2262   .debug_str:0000000000000321 .LASF75
+     /tmp/ccB1Qf7o.s:2304   .debug_str:00000000000003e3 .LASF76
+     /tmp/ccB1Qf7o.s:2228   .debug_str:0000000000000252 .LASF77
+     /tmp/ccB1Qf7o.s:2202   .debug_str:00000000000001cb .LASF78
+     /tmp/ccB1Qf7o.s:2380   .debug_str:00000000000005c0 .LASF79
+     /tmp/ccB1Qf7o.s:2266   .debug_str:0000000000000333 .LASF80
+     /tmp/ccB1Qf7o.s:2212   .debug_str:00000000000001f6 .LASF81
+     /tmp/ccB1Qf7o.s:2178   .debug_str:000000000000015b .LASF82
+     /tmp/ccB1Qf7o.s:2272   .debug_str:000000000000035d .LASF83
+     /tmp/ccB1Qf7o.s:2222   .debug_str:0000000000000230 .LASF84
+     /tmp/ccB1Qf7o.s:2362   .debug_str:000000000000056d .LASF85
+     /tmp/ccB1Qf7o.s:2164   .debug_str:000000000000011e .LASF86
+     /tmp/ccB1Qf7o.s:2158   .debug_str:0000000000000103 .LASF87
+     /tmp/ccB1Qf7o.s:2326   .debug_str:000000000000044c .LASF88
+     /tmp/ccB1Qf7o.s:2284   .debug_str:000000000000038c .LASF89
+     /tmp/ccB1Qf7o.s:2356   .debug_str:0000000000000554 .LASF90
+     /tmp/ccB1Qf7o.s:2218   .debug_str:0000000000000216 .LASF91
+     /tmp/ccB1Qf7o.s:2282   .debug_str:0000000000000386 .LASF92
+     /tmp/ccB1Qf7o.s:2122   .debug_str:000000000000003b .LASF93
+     /tmp/ccB1Qf7o.s:2312   .debug_str:0000000000000415 .LASF94
+     /tmp/ccB1Qf7o.s:2332   .debug_str:0000000000000461 .LASF95
+     /tmp/ccB1Qf7o.s:2342   .debug_str:000000000000050b .LASF96
+GAS LISTING /tmp/ccB1Qf7o.s 			page 5
+
+
+     /tmp/ccB1Qf7o.s:2350   .debug_str:0000000000000538 .LASF97
+     /tmp/ccB1Qf7o.s:2336   .debug_str:000000000000046d .LASF98
+     /tmp/ccB1Qf7o.s:2226   .debug_str:0000000000000245 .LASF99
+     /tmp/ccB1Qf7o.s:2370   .debug_str:0000000000000590 .LASF100
+     /tmp/ccB1Qf7o.s:2198   .debug_str:00000000000001b6 .LASF101
+     /tmp/ccB1Qf7o.s:2294   .debug_str:00000000000003b9 .LASF102
+     /tmp/ccB1Qf7o.s:2374   .debug_str:00000000000005a6 .LASF103
+     /tmp/ccB1Qf7o.s:2296   .debug_str:00000000000003c4 .LASF104
+     /tmp/ccB1Qf7o.s:2378   .debug_str:00000000000005b2 .LASF105
+     /tmp/ccB1Qf7o.s:2144   .debug_str:00000000000000bc .LASF106
+     /tmp/ccB1Qf7o.s:2360   .debug_str:0000000000000563 .LASF107
+     /tmp/ccB1Qf7o.s:2224   .debug_str:0000000000000239 .LASF108
+     /tmp/ccB1Qf7o.s:2346   .debug_str:0000000000000518 .LASF109
+     /tmp/ccB1Qf7o.s:2184   .debug_str:000000000000017c .LASF110
+     /tmp/ccB1Qf7o.s:2142   .debug_str:00000000000000ad .LASF111
+     /tmp/ccB1Qf7o.s:2182   .debug_str:000000000000016b .LASF112
+     /tmp/ccB1Qf7o.s:2130   .debug_str:000000000000005c .LASF113
+     /tmp/ccB1Qf7o.s:2132   .debug_str:000000000000006b .LASF114
+     /tmp/ccB1Qf7o.s:2274   .debug_str:0000000000000362 .LASF115
+     /tmp/ccB1Qf7o.s:2256   .debug_str:0000000000000309 .LASF116
+     /tmp/ccB1Qf7o.s:2246   .debug_str:0000000000000297 .LASF117
+     /tmp/ccB1Qf7o.s:2366   .debug_str:000000000000057d .LASF118
+     /tmp/ccB1Qf7o.s:2138   .debug_str:000000000000009c .LASF133
+     /tmp/ccB1Qf7o.s:2320   .debug_str:0000000000000431 .LASF119
+     /tmp/ccB1Qf7o.s:2348   .debug_str:0000000000000525 .LASF120
+     /tmp/ccB1Qf7o.s:2176   .debug_str:000000000000014e .LASF121
+     /tmp/ccB1Qf7o.s:2290   .debug_str:00000000000003a6 .LASF122
+     /tmp/ccB1Qf7o.s:2126   .debug_str:000000000000004e .LASF123
+     /tmp/ccB1Qf7o.s:2232   .debug_str:0000000000000260 .LASF124
+     /tmp/ccB1Qf7o.s:2248   .debug_str:00000000000002a0 .LASF125
+     /tmp/ccB1Qf7o.s:2252   .debug_str:00000000000002b3 .LASF126
+     /tmp/ccB1Qf7o.s:2330   .debug_str:000000000000045a .LASF127
+     /tmp/ccB1Qf7o.s:2376   .debug_str:00000000000005ab .LASF128
+     /tmp/ccB1Qf7o.s:2240   .debug_str:000000000000027d .LASF129
+     /tmp/ccB1Qf7o.s:14     .text._read:0000000000000000 .LFB1
+     /tmp/ccB1Qf7o.s:27     .text._read:0000000000000004 .LFE1
+     /tmp/ccB1Qf7o.s:2079   .debug_loc:0000000000000000 .LLST0
+     /tmp/ccB1Qf7o.s:2140   .debug_str:00000000000000a7 .LASF134
+     /tmp/ccB1Qf7o.s:18     .text._read:0000000000000000 .LVL0
+     /tmp/ccB1Qf7o.s:24     .text._read:0000000000000002 .LVL1
+     /tmp/ccB1Qf7o.s:39     .debug_info:0000000000000000 .Ldebug_info0
+
+NO UNDEFINED SYMBOLS
